@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-background"></div>
+    <main class="auth-container">
+        <section class="panel welcome-panel">
+            <div class="welcome-copy">
+                <span>Welcome</span>
+                <h1>Login with Google</h1>
+                <p> Please log in with your Google account to continue.</p>
+            </div>
+        </section>
+        <section class="panel login-panel">
+            <div class="login-header">
+                <h2>Google Login</h2>
+                <p>
+                 Securely sign in with your Google account.
+                </p>
+            </div>
+            <form class="login-form" action="player.html" method="get">
+                <label class="input-group">
+                    <span class="input-icon">📧</span>
+                    <input type="email" 
+                    name="email" 
+                    placeholder="Email" 
+                    required 
+                    />
+                </label>
+                <label class="input-group">
+                    <span class="input-icon">🔒</span>
+                    <input type="password" 
+                    name="password" 
+                    placeholder="Password" 
+                    autocomplete="current-password"
+                    required 
+                    />
+                </label>
+                <button class="primary-button" type="submit">Login with Google</button>
+            <div class="form-footer">
+            <a class="secondary-link" href="index.html">Back to login</a>
+          </div>
+            </form>
+        </section>
+</body>
+</html>

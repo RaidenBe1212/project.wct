@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register - Top10 Football player</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-background"></div>
+    <main class="auth-container">
+      <section class="panel welcome-panel">
+        <div class="welcome-copy">
+          <span>Register</span>
+          <h1>Create your account</h1>
+          <p>Sign up now and join the football app to view top players</p>
+          <a class="ghost-button" href="index.html">Back to Login</a>
+        </div>
+      </section>
+
+      <section class="panel login-panel">
+        <div class="login-header">
+          <h2>Register</h2>
+          <p>
+            Enter your details to create an account and continue to the football
+            app.
+          </p>
+        </div>
+        <form class="login-form" action="players.html" method="get">
+          <label class="input-group">
+            <span class="input-icon">👤</span>
+            <input
+              type="text"
+              placeholder="Username"
+              autocomplete="username"
+              required
+            />
+          </label>
+          <label class="input-group">
+            <span class="input-icon">📧</span>
+            <input
+              type="email"
+              placeholder="Email"
+              autocomplete="email"
+              required
+            />
+          </label>
+          <label class="input-group">
+            <span class="input-icon">🔒</span>
+            <input
+              type="password"
+              placeholder="Password"
+              autocomplete="new-password"
+              required
+            />
+          </label>
+          <button class="primary-button" type="submit">Register</button>
+        </form>
+        <div class="social-signin">
+          <span>or register with social platforms</span>
+          <div class="social-buttons">
+            <a
+              class="social-btn google"
+              href="Google.html"
+              aria-label="Register with Google"
+              >G</a
+            >
+            <a
+              class="social-btn facebook"
+              href="Facebook.html"
+              aria-label="Register with Facebook"
+              >f</a
+            >
+            <a
+              class="social-btn linkedin"
+              href="Linkedin.html"
+              aria-label="Register with LinkedIn"
+              >in</a
+            >
+            <a
+              class="social-btn mail"
+              href="Mail.html"
+              aria-label="Register with Mail"
+              >M</a
+            >
+          </div>
+          <div class="social-platform-list"></div>
+        </div>
+        <footer class="page-footer">
+          <a href="help-center.html">Help Center</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+        </footer>
+      </section>
+    </main>
+  </body>
+</html>

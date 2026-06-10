@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Top10 Famous Football Player</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-background"></div>
+    <main class="auth-container">
+      <section class="panel welcome-panel">
+        <div class="welcome-copy">
+          <span>welcome</span>
+          <h1>Hello, Welcome to Top10 Famous Football Player!</h1>
+          <p>Don't have an account?</p>
+          <a class="ghost-button" href="register.html">Register</a>
+        </div>
+      </section>
+
+      <section class="panel login-panel">
+        <div class="login-header">
+          <h2>Login</h2>
+          <p>Log in to open the Football App</p>
+        </div>
+
+        <form class="login-form" action="player.html" method="get">
+          <label class="input-group">
+            <span class="input-icon">👤</span>
+            <input
+              type="text"
+              name="username"
+              placeholder="Username"
+              required
+            />
+          </label>
+
+          <label class="input-group">
+            <span class="input-icon">🔒</span>
+            <input
+              type="password"
+              name="password"
+              placeholder="Password"
+              autocomplete="current-password"
+              required
+            />
+          </label>
+
+          <div class="form-footer">
+            <a class="forgot-link" href="forgot-password.html"
+              >Forgot Password?</a
+            >
+          </div>
+
+          <button class="primary-button" type="submit">Login</button>
+        </form>
+
+        <div class="social-login">
+          <span>or login with social platforms</span>
+          <div class="social-login-buttons">
+            <a class="social-button google" href="google.html">G</a>
+            <a class="social-button facebook" href="facebook.html">F</a>
+            <a class="social-button twitter" href="twitter.html">X</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
